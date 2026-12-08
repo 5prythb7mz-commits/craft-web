@@ -1,0 +1,122 @@
+{
+ "versione": "9c32a6e9af70",
+ "totale": 198172808,
+ "files": [
+  {
+   "path": "app.js",
+   "size": 10387
+  },
+  {
+   "path": "effectcraft/audio-worklet.js",
+   "size": 1298
+  },
+  {
+   "path": "effectcraft/effectcraft_web.js",
+   "size": 192089
+  },
+  {
+   "path": "effectcraft/effectcraft_web_bg.wasm",
+   "size": 95578753
+  },
+  {
+   "path": "effectcraft/favicon.svg",
+   "size": 350998
+  },
+  {
+   "path": "effectcraft/icon-256.png",
+   "size": 57151
+  },
+  {
+   "path": "effectcraft/icon-512.png",
+   "size": 150412
+  },
+  {
+   "path": "effectcraft/index.html",
+   "size": 5664
+  },
+  {
+   "path": "effectcraft/manifest.webmanifest",
+   "size": 568
+  },
+  {
+   "path": "effectcraft/snippets/effectcraft-web-cbb10dc88691ff90/js/host.js",
+   "size": 28386
+  },
+  {
+   "path": "effectcraft/snippets/eframe-d31a8450ea12dfc1/inline0.js",
+   "size": 280
+  },
+  {
+   "path": "effectcraft/sw.js",
+   "size": 2267
+  },
+  {
+   "path": "effectcraft/worker.js",
+   "size": 2144
+  },
+  {
+   "path": "filmcraft/audio-worklet.js",
+   "size": 1820
+  },
+  {
+   "path": "filmcraft/favicon.png",
+   "size": 17152
+  },
+  {
+   "path": "filmcraft/filmcraft_web.js",
+   "size": 197234
+  },
+  {
+   "path": "filmcraft/filmcraft_web_bg.wasm",
+   "size": 69985540
+  },
+  {
+   "path": "filmcraft/index.html",
+   "size": 5077
+  },
+  {
+   "path": "filmcraft/snippets/eframe-d31a8450ea12dfc1/inline0.js",
+   "size": 280
+  },
+  {
+   "path": "icona-192.png",
+   "size": 980
+  },
+  {
+   "path": "icona-512.png",
+   "size": 2901
+  },
+  {
+   "path": "index.html",
+   "size": 4096
+  },
+  {
+   "path": "manifest.webmanifest",
+   "size": 418
+  },
+  {
+   "path": "soundcraft/ai.storyteller.soundcraft-4f86cc0f1d19c49f.png",
+   "size": 4252
+  },
+  {
+   "path": "soundcraft/index.html",
+   "size": 2865
+  },
+  {
+   "path": "soundcraft/snippets/eframe-d31a8450ea12dfc1/inline0.js",
+   "size": 280
+  },
+  {
+   "path": "soundcraft/soundcraft-web-5560d7ecb03ae73.js",
+   "size": 177621
+  },
+  {
+   "path": "soundcraft/soundcraft-web-5560d7ecb03ae73_bg.wasm",
+   "size": 31390631
+  },
+  {
+   "path": "sw.js",
+   "size": 1264
+  }
+ ]
+}
